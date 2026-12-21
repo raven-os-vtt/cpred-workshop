@@ -1,0 +1,90 @@
+{
+  "id": "world-of-gigs",
+  "title": "CPR: World of Gigs",
+  "description": "Cities Without Number gig generator for Cyberpunk RED, with a weekly fixer/heat simulation (Gig Board) and an importer that restores the mission-tag journals from your own copy of the book. Fork of TheFlatline's World of Gigs. [V13 patch for the Mournfall CPR world: renderChatMessageHTML, Simple Calendar Reborn]",
+  "version": "1.6.0-v13.1",
+  "authors": [
+    {
+      "name": "TheFlatline",
+      "flags": {}
+    },
+    {
+      "name": "balmiervegasloungeact",
+      "flags": {}
+    }
+  ],
+  "url": "https://github.com/balmiervegasloungeact/CPR-World-Of-Gigs",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351",
+    "maximum": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "cyberpunk-red-core",
+        "type": "system",
+        "compatibility": {}
+      }
+    ],
+    "recommends": [
+      {
+        "id": "foundryvtt-simple-calendar",
+        "type": "module",
+        "reason": "Dates gigs on the in-world calendar and adds GM-only notes linking to each gig.",
+        "compatibility": {}
+      },
+      {
+        "id": "night-city-map",
+        "type": "module",
+        "reason": "Gigs on the street appear in the Agent phone (Gigs tab) and fixers become Agent contacts; players take gigs there.",
+        "compatibility": {}
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/world-of-gigs.css"
+  ],
+  "packs": [
+    {
+      "name": "world-of-gigs-tables",
+      "label": "World of Gigs Tables",
+      "path": "packs/world-of-gigs-tables",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "cyberpunk-red-core",
+      "flags": {}
+    },
+    {
+      "name": "world-of-gigs-scripts",
+      "label": "World of Gigs Scripts",
+      "path": "packs/world-of-gigs-scripts",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "cyberpunk-red-core",
+      "flags": {}
+    },
+    {
+      "name": "world-of-gigs-journals",
+      "label": "World of Gigs Journals",
+      "path": "packs/world-of-gigs-journals",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "cyberpunk-red-core",
+      "flags": {}
+    }
+  ],
+  "flags": {}
+}

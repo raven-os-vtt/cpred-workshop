@@ -1,0 +1,56 @@
+{
+  "id": "cyberpunkred-importer",
+  "title": "Cyberpunk RED Importer",
+  "description": "Import character data from cyberpunkred.com [V13 patch for the Mournfall CPR world: AppV2 header control]",
+  "version": "0.4.1-v13.1",
+  "library": "false",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351",
+    "maximum": "13"
+  },
+  "authors": [
+    {
+      "name": "Aaron Olkin",
+      "url": "https://github.com/aolkin"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "cyberpunk-red-core",
+        "type": "system",
+        "compatibility": {
+          "verified": "0.92"
+        }
+      }
+    ],
+    "requires": [],
+    "recommends": [
+      {
+        "id": "quick-insert",
+        "type": "module",
+        "manifest": "https://gitlab.com/fvtt-modules-lab/quick-insert/-/releases/3.7.1/downloads/module.json",
+        "compatibility": {
+          "verified": "3.7.1"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/module.js"
+  ],
+  "styles": [
+    "styles/module.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "languages/en.json"
+    }
+  ],
+  "url": "https://github.com/aolkin/cyberpunkred-importer",
+  "license": "LICENSE",
+  "readme": "README.md"
+}

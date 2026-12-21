@@ -1,0 +1,108 @@
+{
+  "id": "simple-weather-night-city",
+  "title": "Simple Weather: Night City Edition",
+  "description": "Simple Weather v1.20.2 fork for Cyberpunk RED: Night City Weather DLC tables, date-keyed history, strange events and FXMaster presets [V13 patch for the Mournfall CPR world: works with Simple Calendar Reborn]",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13.351"
+  },
+  "esmodules": [
+    "scripts/index.js"
+  ],
+  "styles": [
+    "styles/simple-weather.css"
+  ],
+  "packs": [
+    {
+      "name": "weather-conditions",
+      "label": "Night City Weather Conditions",
+      "path": "packs/weather-conditions",
+      "type": "Item",
+      "system": "cyberpunk-red-core",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "weather-tables",
+      "label": "Night City Weather Tables",
+      "path": "packs/weather-tables",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "de",
+      "name": "Deutsch",
+      "path": "lang/de.json"
+    },
+    {
+      "lang": "sv",
+      "name": "Svenska",
+      "path": "lang/sv.json"
+    },
+    {
+      "lang": "fr",
+      "name": "Fran\u00e7ais",
+      "path": "lang/fr.json"
+    },
+    {
+      "lang": "hi",
+      "name": "Hindi",
+      "path": "lang/hi.json"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl.json"
+    }
+  ],
+  "authors": [
+    {
+      "name": "balmiervegasloungeact (Night City Edition)"
+    },
+    {
+      "name": "Dov Rosenberg (original Simple Weather)",
+      "url": "https://github.com/dovrosenberg/foundry-simple-weather"
+    }
+  ],
+  "version": "0.3.12-v13.4",
+  "url": "https://github.com/balmiervegasloungeact/foundry-simple-weather-night-city",
+  "license": "https://github.com/dovrosenberg/foundry-simple-weather/blob/master/LICENSE.md",
+  "readme": "https://github.com/balmiervegasloungeact/foundry-simple-weather-night-city",
+  "bugs": "https://github.com/balmiervegasloungeact/foundry-simple-weather-night-city/issues",
+  "changelog": "https://github.com/balmiervegasloungeact/foundry-simple-weather-night-city/releases",
+  "relationships": {
+    "requires": [],
+    "recommends": [
+      {
+        "id": "foundryvtt-simple-calendar-reborn",
+        "type": "module",
+        "compatibility": {
+          "minimum": "2.5.0",
+          "verified": "2.5.5"
+        }
+      },
+      {
+        "id": "fxmaster",
+        "type": "module",
+        "compatibility": {
+          "verified": "7.5.2"
+        }
+      }
+    ]
+  },
+  "socket": true
+}

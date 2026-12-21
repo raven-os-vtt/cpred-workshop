@@ -1,0 +1,23 @@
+HOW TO REBUILD "V13 Upgrade Package.zip"
+
+The package is always built from this kit folder, never edited by hand.
+Claude does this with the "cpred-upgrade-package" skill. By hand it is:
+
+1. Change the files in this kit (module folders, trial-on-pc, upgrade-scripts).
+   Bump the patched module's version in its module.json (e.g. -v13.2 -> -v13.3).
+2. Update README.md (it ships as "Technical notes.md") and, if the steps changed,
+   the guide doc on claude.ai, then export it again as
+   0_Workshop\V13 Upgrade Guide.pdf.
+3. Build (in Claude's workspace, after staging this kit and the PDF):
+     python3 -I _build/build_package.py <kit folder> "<V13 Upgrade Guide.pdf>" "V13 Upgrade Package.zip"
+   The build stops if a module.json is broken or has an update URL, a script
+   has a syntax error, or a .bat lost its Windows line endings.
+4. Copy the result to 0_Workshop\V13 Upgrade Package.zip (keep the old one as
+   0_Workshop\Backups\V13 Upgrade Package <date>.zip first).
+
+Package layout:
+  START HERE.txt         <- _build\START HERE.txt
+  Technical notes.md     <- README.md
+  V13 Upgrade Guide.pdf  <- 0_Workshop\V13 Upgrade Guide.pdf
+  modules\<id>\          <- every kit folder with a module.json
+  trial-on-pc\, upgrade-scripts\  <- as-is

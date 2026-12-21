@@ -1,0 +1,23 @@
+{
+  "id": "cpr-v13-fixes",
+  "title": "CPR V13 Fixes",
+  "description": "Small compatibility fixes for the Elflines Cyberpunk RED world on Foundry V13. 1) Replaces Foundry's built-in 'Simplified Gregorian' world calendar with a real Gregorian calendar counted from 1970, so Pneuma Crew Tools 2.x shows the same date as Simple Calendar Reborn (e.g. 2045-08-08 instead of 0075-08-26). 2) Ammo guard for Cyberpunk RED-Core 0.93.x: a spare ammo stack that a loaded gun points at is never deleted together with that gun (container take button, vendor sale, delete with installed items), so lockers and HQ storage keep their spare rounds. 3) Cyberware guard: cyberware kept inside a gear container (e.g. Memory Chips in a ChipVault) no longer makes RED's 'installed in actor' check crash, which blocked every sheet attack for that character with Pneuma Combat Tools 2.0.8. 4) Actor create fix: Actor.implementation.create (RED's own actor classes, used by Foundry's Create Actor dialog and modules like Pneuma Crew Tools) always returns the new actor; RED 0.93.2 returns nothing for containers, mooks, Black ICE and demons, which broke Crew Tools' new-headquarters save. 5) Container create defaults: a new container keeps the ownership and container type its creator asked for (RED made every new container a shop owned by all players, e.g. Crew Tools headquarters and duplicated stash lockers); sidebar-created containers are unchanged.",
+  "version": "1.4.0",
+  "authors": [
+    {
+      "name": "Kieran"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351",
+    "maximum": "13"
+  },
+  "esmodules": [
+    "fixes.js",
+    "ammo-guard.js",
+    "cyberware-guard.js",
+    "actor-create-return.js",
+    "container-create-defaults.js"
+  ]
+}

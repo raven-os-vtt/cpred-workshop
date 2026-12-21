@@ -1,0 +1,36 @@
+V13 UPGRADE PACKAGE - Cyberpunk RED world (mf-cpr)
+Foundry V12 (12.343) -> V13 (13.351), Cyberpunk RED-Core 0.92.4 -> 0.93.2
+Prepared 18 Dec 2026 and tested on a full copy of the server.
+
+READ FIRST: "V13 Upgrade Guide.pdf". Every step is in there, in order.
+
+WHAT'S IN HERE
+  V13 Upgrade Guide.pdf   The step-by-step guide.
+  trial-on-pc\            Two scripts for the trial run on your Windows PC:
+                            V13-Trial-1-Download.bat  copies the world from the server
+                                                      (read-only) to C:\FoundryV13Trial
+                            V13-Trial-2-Start.bat     starts V13 at http://localhost:30013
+  upgrade-scripts\        Three scripts used during the upgrade (trial and server):
+                            0  run in the V12 world BEFORE upgrading (Script macro)
+                            1  paste into the V13 Setup page console (F12)
+                            2  run in the V13 world AFTER migration (Script macro, run twice)
+  modules\                Patched modules. Copy every folder in here into
+                          Data\modules (choose Overwrite). Only changed files are included.
+  Technical notes.md      What each patch changes and why (for Kieran / Claude).
+
+ORDER
+  1. Trial on your PC first (guide: "Trial run on your own PC first").
+  2. When the trial passes the smoke test, do the same on the server.
+
+YOU WILL NEED
+  - About 20 GB free on the PC
+  - Node.js LTS (nodejs.org)
+  - Foundry 13.351, Node.js version, from your foundryvtt.com account
+  - Your server login (the download script asks for it)
+
+IF WINDOWS BLOCKS THE .BAT FILES
+  Right-click the zip > Properties > tick "Unblock" > OK, then extract again.
+  Or click "More info" > "Run anyway" on the warning.
+
+The server stays on V12 and is not changed until you choose to upgrade it.
+Questions or errors: send Kieran a screenshot and anything red in the F12 console.

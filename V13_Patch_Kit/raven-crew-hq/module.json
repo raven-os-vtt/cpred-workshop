@@ -1,0 +1,37 @@
+{
+  "id": "raven-crew-hq",
+  "title": "RAVEN//OS — Night City Crew HQ",
+  "description": "Foundry v12 RAVEN//OS Last Haiku HQ v0.4.11: live-session hotfix for Morale ballot eligibility, automatic Journal-to-Scene facility visibility sync, and native Stash withdrawal guidance; existing artwork and records preserved. V13 patch: compatibility range widened to Foundry 13 for testing; code unchanged.",
+  "version": "0.4.11-v13.1",
+  "authors": [
+    {
+      "name": "Cyberpunk RED GM collaboration"
+    }
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13.351",
+    "maximum": "13"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/launcher.css"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "cyberpunk-red-core",
+        "type": "system"
+      }
+    ]
+  },
+  "flags": {
+    "raven-crew-hq": {
+      "legacyGM": "1.23",
+      "legacyPlayer": "2.2",
+      "schema": "Additive nativeStorage + facilityVote + modularScene; original HQ Journal and legacy Item Piles refs preserved"
+    }
+  }
+}

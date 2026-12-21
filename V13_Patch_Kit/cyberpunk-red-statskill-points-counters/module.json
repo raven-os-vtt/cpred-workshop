@@ -1,0 +1,31 @@
+{
+  "id": "cyberpunk-red-statskill-points-counters",
+  "title": "Cyberpunk RED Stat/Skill Points Counters",
+  "version": "1.0.1-v13.1",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351",
+    "maximum": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "cyberpunk-red-core",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "esmodules": [
+    "module.js"
+  ],
+  "authors": [
+    {
+      "name": "AlexMorgan3817",
+      "url": "https://boosty.to/bright-shards",
+      "discord": "_Elar_",
+      "flags": {}
+    }
+  ],
+  "description": " [V13 patch for the Mournfall CPR world: AppV2 character sheet hook]"
+}

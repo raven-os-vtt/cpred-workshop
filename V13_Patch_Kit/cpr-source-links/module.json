@@ -1,0 +1,42 @@
+{
+  "id": "cpr-source-links",
+  "title": "Cyberpunk RED Source Links",
+  "description": "A module that adds links to source pdf files. [V13 patch for the Mournfall CPR world: links built from RED 0.93 system.sources, AppV2 item sheets]",
+  "authors": [
+    {
+      "name": "Andrey1408",
+      "url": "https://github.com/aponomarev1408",
+      "flags": {}
+    }
+  ],
+  "version": "1.0.0-v13.1",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351",
+    "maximum": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "cyberpunk-red-core",
+        "type": "system",
+        "compatibility": {
+          "verified": "v0.88.2"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "pdf-pager",
+        "type": "module",
+        "compatibility": {
+          "verified": "1.5.4"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/cpr-source-links.js"
+  ],
+  "license": "GPL v3"
+}
